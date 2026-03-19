@@ -1,4 +1,4 @@
-Here’s a **clean, professional GitHub README.md** for your **Git Merge Lab** 👇 (ready to copy-paste)
+
 
 ---
 
